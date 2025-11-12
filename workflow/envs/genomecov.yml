@@ -1,0 +1,10 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - bedtools =2.29.2
+  - samtools =1.10
+  - ucsc-bedgraphtobigwig
+  - htslib

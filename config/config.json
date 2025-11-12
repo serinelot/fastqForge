@@ -1,0 +1,26 @@
+path:
+  fastq: "data/fastq/"
+  star_index: "data/references/star_index/"
+  chrNameLength: "data/references/star_index/chrNameLength.txt"
+  coco_git_link: "https://github.com/scottgroup/coco.git"
+  transcriptome : "data/references/transcriptome.fa"
+  coco_correct_annotation : "data/references/gtf/Homo_sapiens.GRCh38.115_correct_annotation.gtf"
+  filter_protein_coding_gtf_coco: "data/references/gtf/Homo_sapiens.GRCh38.115_correct_annotation_pc.gtf"
+  fasta_index: "data/references/genome_fa/Homo_sapiens.GRCh38.115.dna.primary_assembly.fa.fai"
+  fai_to_chromsizes: "data/references/genome_fa/GRCh38.115.chrom.sizes"
+
+fastq:
+  sra_list:   "data/references/sra_id_wget.txt"
+
+download:
+  human_gtf: "https://ftp.ensembl.org/pub/release-115/gtf/homo_sapiens/Homo_sapiens.GRCh38.115.gtf.gz"
+  human_genome_fa: "https://ftp.ensembl.org/pub/release-115/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz"
+
+dge:
+  filter_count_threshold: 5
+
+splicing:
+  readlength: 150
+  fdr: 0.05
+  dpsi: 0.05
+  min_tpm: 0.75
