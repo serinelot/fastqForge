@@ -25,7 +25,7 @@ qc_post_trim:
     job-name: "qc_post_trim.{wildcards.id}"
     cpus-per-task: 3
     mem: 2G
-    time: 0-1:00:00
+    time: 0-2:00:00
 
 #IV_align_star
 
@@ -40,6 +40,12 @@ star_alignReads:
     cpus-per-task: 32
     mem: 130G
     time: 0-2:00:00
+
+index_bam:
+    job-name: "index_bam.{wildcards.id}"
+    cpus-per-task: 1
+    mem: 2G
+    time: 0-0:20:00
 
 #V_quant_coco
 

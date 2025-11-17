@@ -65,7 +65,7 @@ rule call_apoe_genotype:
     output:
         vcf = "results/genotyping/{id}/apoe.vcf"
     params:
-        region = "19:45411000-45413000" 
+        region = "19:44000000-46000000" 
     conda:
         "../envs/freebayes.yml"
     threads: 1

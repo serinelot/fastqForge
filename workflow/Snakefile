@@ -55,7 +55,8 @@ rule III_preprocess:
 rule IV_align_star:
     input:
         star_index = config["path"]["chrNameLength"],
-        star_alignReads = expand("results/alignment/star/{id}/Aligned.sortedByCoord.out.bam", id=id_list)
+        star_alignReads = expand("results/alignment/star/{id}/Aligned.sortedByCoord.out.bam", id=id_list),
+        index_bam = expand("results/alignment/star/{id}/Aligned.sortedByCoord.out.bam.bai", id = id_list)
 
 rule V_quant_coco:
     input:

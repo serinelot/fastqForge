@@ -70,3 +70,19 @@ rule star_alignReads:
              --alignEndsProtrude 5 ConcordantPair \
         &> {log}
         """
+
+rule index_bam:
+    input:
+        bam = rules.star_alignReads.output.bam
+    output:
+        bai = "results/alignment/star/{id}/Aligned.sortedByCoord.out.bam.bai"
+    conda:
+        "../envs/samtools.yml"
+    threads: 1
+    log:
+        "logs/indexing/{id}.bai.log"
+    shell:
+        """
+        mkdir -p logs/indexing
+        samtools index {input.bam} > {log} 2>&1
+        """
